@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "APIM_MCP": {
+      "commandName": "Project",
+      "commandLineArgs": "--port 7189",
+      "launchBrowser": false
+    }
+  }
+}
